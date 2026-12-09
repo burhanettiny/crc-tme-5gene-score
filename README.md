@@ -2,7 +2,9 @@
 
 Reproducible R code for:
 
-> Yalçınkaya B. *Development and Validation of a 5-Gene Tumor Microenvironment Prognostic Score in Colorectal Cancer.* Revista da Associação Médica Brasileira (manuscript RAMB-2026-0966, under revision).
+> Yalçınkaya B. *A Hub Gene-Derived 5-Gene Tumor Microenvironment Score in Colorectal Cancer: An Exploratory Cross-Platform Reproducibility Analysis.* Revista da Associação Médica Brasileira (manuscript RAMB-2026-0966, under revision).
+>
+> The manuscript was originally submitted as *Development and Validation of a 5-Gene Tumor Microenvironment Prognostic Score in Colorectal Cancer*; it was retitled in the second revision (v1.1.0).
 
 The 5-gene score (IL6, CXCL8, PTGS2, TIMP1, MMP3) was derived with LASSO-Cox in TCGA-COAD (n = 436) from tumour-microenvironment hub genes of a discovery PPI network. It was validated in GSE39582 (n = 562 primary tumours).
 
@@ -29,10 +31,15 @@ The coefficients are in `data/processed/tcga_lasso_coefficients.csv`.
 | `R/11_revision_signatures.R` | Comparison with CMS, CIT and an Oncotype DX Colon-like score; Cohort-2 cell-cycle and curation-free analyses |
 | `R/12_revision_xcell.R` | xCell in both cohorts (signed correlations), gene source, immune/stroma-adjusted Cox |
 | `R/13_revision_ppi_batch.R` | PPI network statistics, top-100 hub tables, PCA before/after ComBat |
+| `R/14_r2_auc_calibration_myc_rule.R` | (R2) Time-dependent AUC at 1/3/5 years with CIs, calibration slope and plot, Brier score, MYC analyses, pre-specified GO-based gene-selection rule |
+| `R/15_r2_xcell_purity_null.R` | (R2) Tumour purity (CPE/ESTIMATE), purity-adjusted xCell correlations and Cox models, random 5-gene null model |
+| `R/16_r2_discovery_robustness.R` | (R2) Discovery-cohort agreement (Venn/Jaccard), design-matched subsampling, hub bootstrap stability |
+| `R/17_r2_optimism_direction.R` | (R2) Bootstrap optimism correction of the whole LASSO-Cox procedure, gene-direction (univariable/multivariable HR) analysis |
 | `tools/export_processed_data.R` | Author-side script that exported `data/processed/` from the original workspace |
 | `tools/add_tissue_and_cms.R` | Adds the `tissue` column to the GSE39582 table and recomputes CMS on primary tumours only (v1.0.1) |
 | `data/processed/` | Derived analysis tables (see below) |
-| `results/revision/` | Supplementary tables and figures produced by scripts 08–13 |
+| `results/revision/` | Supplementary tables and figures produced by scripts 08–13 (first revision) |
+| `results/revision2/` | Tables and figures produced by scripts 14–17 (second revision; Supplementary Tables S17–S22, Figures S8–S10) |
 
 ## Data
 
@@ -66,9 +73,14 @@ remotes::install_github("Lothelab/CMScaller")   # only for RECOMPUTE_CMS in scri
 
 ## Revision analyses (from data/processed; ~10 minutes)
 source("run_revision.R")
+
+## Second-revision analyses (R2)
+install.packages(c("rms","riskRegression","tidyestimate"))
+BiocManager::install(c("TCGAbiolinks","hgu133plus2.db"))
+source("run_revision2.R")
 ```
 
-Scripts 01–03 download the raw data (several GB) and take longer. Script 13 needs the outputs of 01–02 to draw the PCA plots.
+Scripts 01–03 download the raw data (several GB) and take longer. Scripts 13 and 16 need the outputs of 01–02 (`results/cohort1_expr.rds`, `results/cohort2_expr.rds`). Script 15 downloads the GSE39582 series matrix and TCGA expression from UCSC Xena.
 
 Random seeds are fixed (`set.seed(123)` for cross-validation, `2026` for bootstrap). For `glmnet` ≥ 5.0, Breslow ties are set explicitly (`cox.ties = "breslow"`) to match the original analysis.
 
@@ -78,6 +90,12 @@ Random seeds are fixed (`set.seed(123)` for cross-validation, `2026` for bootstr
 2. **xCell correlations.** These were reported as absolute values. Signed values are in `R/12_revision_xcell.R`.
 3. **Table 3.** Regenerated directly from the analysis output (`R/10_revision_subgroups_utility.R`).
 4. **Non-tumoural samples in GSE39582 (v1.0.1).** GSE39582 contains 566 primary tumours and 19 non-tumoural mucosa samples. The first export kept 17 mucosa samples with survival data (n = 579). From v1.0.1 all analyses use primary tumours only (n = 562, 191 deaths), and CMS labels are recomputed on tumours only.
+
+## Changes in v1.1.0 (second revision)
+
+- Scripts 14–17 and `results/revision2/` were added.
+- The manuscript was reframed as an exploratory cross-platform reproducibility analysis and retitled.
+- The 5-gene score, its coefficients and all v1.0.1 analyses are unchanged.
 
 ## License
 
