@@ -1,0 +1,9 @@
+"measure","value"
+"DEG genes, Cohort-1",2041
+"DEG genes, Cohort-2",1329
+"Shared DEG genes",927
+"Jaccard index (DEG genes)",0.379
+"Same direction among shared DEGs, %",99.9
+"Pearson r of log2FC, all genes",0.819
+"Shared genes among top-25 hubs",5
+"Jaccard index (top-25 hubs)",0.111

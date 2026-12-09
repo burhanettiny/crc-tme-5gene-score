@@ -1,0 +1,161 @@
+Warning:  we couldn't map to STRING 18% of your identifiersSTRING graph: 19488 nodes, 929472 edges
+                             measure    value
+                 DEG genes, Cohort-1 2041.000
+                 DEG genes, Cohort-2 1329.000
+                    Shared DEG genes  927.000
+           Jaccard index (DEG genes)    0.379
+ Same direction among shared DEGs, %   99.900
+      Pearson r of log2FC, all genes    0.819
+      Shared genes among top-25 hubs    5.000
+         Jaccard index (top-25 hubs)    0.111
+Top-25 hubs, Cohort-1: IL6, IL1B, MYC, MMP9, CD44, CXCL8, BCL2, AGT, IGF1, COL1A1, ICAM1, PTGS2, CCND1, IL1A, CXCL12, COL1A2, KIT, SERPINE1, SPP1, CXCL10, CSF2, PDGFRB, CD36, TIMP1, CXCL1 
+Top-25 hubs, Cohort-2: MYC, CDK1, CCNB1, TOP2A, CD44, CCNA2, AURKA, CHEK1, MAD2L1, BUB1B, CXCL8, KIF23, KIF11, BUB1, EZH2, FOXM1, CDC6, BCL2, KIF20A, CCND1, CCNB2, UBE2C, ANLN, NUF2, FEN1 
+                              design n_samples median_DEGs
+                  Cohort-1, balanced        60      2029.5
+                  Cohort-2, balanced        72      1264.5
+ Cohort-2 without GSE32323, balanced        38       798.5
+ TME10_in_top25_median K2_in_top25_median
+                     9                2.0
+                     3               10.0
+                     7                7.5
+                                       comparison
+                  Cohort-1 vs Cohort-2 (balanced)
+ Cohort-1 vs Cohort-2 without GSE32323 (balanced)
+ DEG_Jaccard_median DEG_Jaccard_IQR hub_Jaccard_median
+              0.380   0.375\342\200\2230.383              0.163
+              0.307   0.302\342\200\2230.312              0.316
+   gene top25_pct_C1 top25_pct_C2 top25_pct_C2u
+    IL6          100            0             0
+   IL1B          100            0           100
+  CXCL8          100          100            99
+    MYC          100          100           100
+  PTGS2          100           40            80
+ COL1A1          100           92            86
+   IL1A          100            0            57
+  TIMP1          100            0            27
+ CXCL12          100            0            63
+   MMP3           14            0            38
+   CDK1            0          100           100
+  CCNB1            0          100           100
+  TOP2A            0          100             8
+   CD44          100          100           100
+  CCNA2            0          100            99
+  AURKA            0          100            96
+  CHEK1            0          100            63
+ MAD2L1            0          100            34
+  KIF23            0          100            47
+   cohort     gene original_rank top25_pct top10_pct
+ Cohort-1      IL6             1     100.0     100.0
+ Cohort-1     IL1B             2     100.0     100.0
+ Cohort-1      MYC             3     100.0     100.0
+ Cohort-1     MMP9             4      93.5      93.5
+ Cohort-1     CD44             5     100.0     100.0
+ Cohort-1    CXCL8             6     100.0     100.0
+ Cohort-1     BCL2             7     100.0      93.0
+ Cohort-1      AGT             8     100.0      79.5
+ Cohort-1     IGF1             9      95.0      41.0
+ Cohort-1   COL1A1            10     100.0      31.0
+ Cohort-1    ICAM1            11      92.5      17.5
+ Cohort-1    PTGS2            12     100.0       6.5
+ Cohort-1    CCND1            13     100.0      10.5
+ Cohort-1     IL1A            14     100.0       1.5
+ Cohort-1   CXCL12            15     100.0       0.0
+ Cohort-1   COL1A2            16      68.0       0.0
+ Cohort-1      KIT            17      87.0       0.0
+ Cohort-1 SERPINE1            18      58.5       0.0
+ Cohort-1     SPP1            19      96.0       0.0
+ Cohort-1   CXCL10            20      95.5       0.0
+ Cohort-1     CSF2            21      73.5       0.0
+ Cohort-1   PDGFRB            22      64.5       0.0
+ Cohort-1     CD36            23      56.0       0.0
+ Cohort-1    TIMP1            24      57.5       0.0
+ Cohort-1    CXCL1            25      15.0       0.0
+ median_rank   rank_IQR
+           1      1\342\200\2231
+           2      2\342\200\2233
+           4      3\342\200\2234
+           6      5\342\200\2237
+           5      5\342\200\2236
+           7      6\342\200\2237
+           8      8\342\200\2239
+           9     8\342\200\22310
+          11    10\342\200\22312
+          11    10\342\200\22313
+          12    11\342\200\22314
+          14    13\342\200\22316
+          14    12\342\200\22316
+          14    13\342\200\22316
+          17    15\342\200\22318
+          23    21\342\200\22327
+          21    19\342\200\22324
+          25 21\342\200\22327.25
+          20    19\342\200\22322
+          20    18\342\200\22322
+          23    20\342\200\22326
+          24    22\342\200\22327
+          25    22\342\200\22327
+          25    23\342\200\22328
+          29    27\342\200\22332
+   cohort   gene original_rank top25_pct top10_pct
+ Cohort-2    MYC             1     100.0     100.0
+ Cohort-2   CDK1             2     100.0      98.0
+ Cohort-2  CCNB1             3      98.0      92.5
+ Cohort-2  TOP2A             4      99.0      92.0
+ Cohort-2   CD44             5      75.0      52.0
+ Cohort-2  CCNA2             6      94.0      82.5
+ Cohort-2  AURKA             7      98.5      82.5
+ Cohort-2  CHEK1             8      97.0      64.5
+ Cohort-2 MAD2L1             9      95.0      24.5
+ Cohort-2  BUB1B            10      82.5      41.0
+ Cohort-2  CXCL8            11      63.5      43.5
+ Cohort-2  KIF23            12      89.5       1.0
+ Cohort-2  KIF11            13      69.0      13.0
+ Cohort-2   BUB1            14      93.0       6.5
+ Cohort-2   EZH2            15      55.0       2.0
+ Cohort-2  FOXM1            16      40.0       1.5
+ Cohort-2   CDC6            17      86.0       0.5
+ Cohort-2   BCL2            18      45.0      22.5
+ Cohort-2 KIF20A            19      85.5       0.5
+ Cohort-2  CCND1            20      54.0      22.0
+ Cohort-2  CCNB2            21      50.0       1.0
+ Cohort-2  UBE2C            22      77.5       1.0
+ Cohort-2   ANLN            23      86.5       1.0
+ Cohort-2   NUF2            24      43.5       0.0
+ Cohort-2   FEN1            25      47.0       0.0
+ median_rank    rank_IQR
+         1.0       1\342\200\2231
+         2.0       2\342\200\2233
+         4.0       3\342\200\2235
+         4.0    4\342\200\2235.25
+         9.5   4\342\200\22325.25
+         6.0       5\342\200\2239
+         8.0       7\342\200\2239
+         9.0      7\342\200\22311
+        13.0     11\342\200\22316
+        11.0     10\342\200\22315
+        14.0   6\342\200\22333.25
+        17.0     15\342\200\22320
+        15.0    12\342\200\223Inf
+        14.0     12\342\200\22317
+        25.0    16\342\200\223Inf
+        29.5    22\342\200\223Inf
+        18.0     16\342\200\22321
+        33.0 11.75\342\200\223Inf
+        20.0     18\342\200\22323
+        24.0  11\342\200\22338.25
+        25.5    17\342\200\223Inf
+        22.0     18\342\200\22325
+        20.0  18\342\200\22323.25
+        26.0     23\342\200\22329
+        26.0  21.75\342\200\22339
+Curated TME genes in Cohort-1 top-25 (bootstrap %):
+   gene top25_pct median_rank
+    IL6     100.0           1
+   IL1B     100.0           2
+    MYC     100.0           4
+  CXCL8     100.0           7
+ COL1A1     100.0          11
+  PTGS2     100.0          14
+   IL1A     100.0          14
+ CXCL12     100.0          17
+  TIMP1      57.5          25

@@ -1,0 +1,19 @@
+"cohort","marker","horizon_years","AUC","L95","U95"
+"TCGA-COAD (training, apparent)","5-gene score",1,0.674,0.588,0.761
+"TCGA-COAD (training, apparent)","5-gene score",3,0.626,0.543,0.71
+"TCGA-COAD (training, apparent)","5-gene score",5,0.6,0.484,0.716
+"TCGA-COAD (training, apparent)","Stage",1,0.686,0.617,0.754
+"TCGA-COAD (training, apparent)","Stage",3,0.72,0.653,0.786
+"TCGA-COAD (training, apparent)","Stage",5,0.654,0.556,0.752
+"TCGA-COAD (training, apparent)","Stage + 5-gene score",1,0.766,0.703,0.828
+"TCGA-COAD (training, apparent)","Stage + 5-gene score",3,0.796,0.73,0.861
+"TCGA-COAD (training, apparent)","Stage + 5-gene score",5,0.73,0.623,0.838
+"GSE39582 (validation)","5-gene score",1,0.532,0.413,0.651
+"GSE39582 (validation)","5-gene score",3,0.586,0.521,0.65
+"GSE39582 (validation)","5-gene score",5,0.547,0.486,0.608
+"GSE39582 (validation)","Stage",1,0.675,0.6,0.75
+"GSE39582 (validation)","Stage",3,0.625,0.574,0.676
+"GSE39582 (validation)","Stage",5,0.599,0.549,0.65
+"GSE39582 (validation)","Stage + 5-gene score",1,0.675,0.58,0.771
+"GSE39582 (validation)","Stage + 5-gene score",3,0.655,0.595,0.715
+"GSE39582 (validation)","Stage + 5-gene score",5,0.612,0.552,0.671

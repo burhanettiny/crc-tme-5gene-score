@@ -1,0 +1,7 @@
+"cohort","term","HR","L95","U95","p","n"
+"TCGA-COAD","Risk score (per SD)",1.71,1.36,2.14,4.11e-06,431
+"TCGA-COAD","Stage III–IV",3.03,1.95,4.71,7.72e-07,431
+"TCGA-COAD","Purity (per SD)",1.13,0.92,1.4,0.245,431
+"GSE39582","Risk score (per SD)",1.22,1.04,1.43,0.0132,562
+"GSE39582","Stage III–IV",1.71,1.28,2.29,0.00026,562
+"GSE39582","Purity (per SD)",1.01,0.86,1.18,0.904,562

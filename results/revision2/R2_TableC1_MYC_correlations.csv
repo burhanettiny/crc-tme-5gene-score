@@ -1,0 +1,19 @@
+"cohort","variable","rho_with_MYC"
+"TCGA-COAD","IL6",-0.02
+"TCGA-COAD","CXCL8",-0.02
+"TCGA-COAD","PTGS2",-0.13
+"TCGA-COAD","TIMP1",-0.23
+"TCGA-COAD","MMP3",0.05
+"TCGA-COAD","risk_score",-0.13
+"TCGA-COAD","xCell: Epithelial cells",-0.17
+"TCGA-COAD","xCell: StromaScore",-0.11
+"TCGA-COAD","xCell: ImmuneScore",-0.13
+"GSE39582","IL6",-0.06
+"GSE39582","CXCL8",0
+"GSE39582","PTGS2",-0.13
+"GSE39582","TIMP1",-0.24
+"GSE39582","MMP3",0.06
+"GSE39582","risk_score",-0.16
+"GSE39582","xCell: Epithelial cells",-0.05
+"GSE39582","xCell: StromaScore",-0.06
+"GSE39582","xCell: ImmuneScore",-0.2

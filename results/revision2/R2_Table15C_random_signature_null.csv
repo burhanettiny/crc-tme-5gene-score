@@ -1,0 +1,9 @@
+"cohort","statistic","observed","null_median","null_95pct","empirical_p"
+"GSE39582","rho MSC",0.478,0.021,0.34,0.008
+"GSE39582","rho Pericytes",0.607,0,0.347,0.003
+"GSE39582","rho StromaScore",0.441,-0.029,0.355,0.025
+"GSE39582","HR per SD",1.206,0.989,1.166,0.023
+"TCGA-COAD","rho MSC",0.51,-0.008,0.357,0.01
+"TCGA-COAD","rho Pericytes",0.247,0.002,0.251,0.052
+"TCGA-COAD","rho StromaScore",0.373,0.003,0.368,0.049
+"TCGA-COAD","HR per SD",1.519,0.997,1.21,0

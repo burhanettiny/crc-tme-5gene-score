@@ -1,0 +1,4 @@
+"design","n_samples","median_DEGs","TME10_in_top25_median","K2_in_top25_median"
+"Cohort-1, balanced",60,2029.5,9,2
+"Cohort-2, balanced",72,1264.5,3,10
+"Cohort-2 without GSE32323, balanced",38,798.5,7,7.5

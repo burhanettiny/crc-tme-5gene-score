@@ -1,0 +1,19 @@
+"cohort","model","horizon_years","Brier","IBS"
+"TCGA-COAD","Null model",1,0.0931,NA
+"TCGA-COAD","Null model",3,0.1693,NA
+"TCGA-COAD","Null model",5,0.2279,NA
+"TCGA-COAD","Stage",1,0.0891,NA
+"TCGA-COAD","Stage",3,0.1511,NA
+"TCGA-COAD","Stage",5,0.2123,NA
+"TCGA-COAD","Stage + 5-gene score",1,0.0865,NA
+"TCGA-COAD","Stage + 5-gene score",3,0.1418,NA
+"TCGA-COAD","Stage + 5-gene score",5,0.1976,NA
+"GSE39582","Null model",1,0.0562,NA
+"GSE39582","Null model",3,0.1687,NA
+"GSE39582","Null model",5,0.2178,NA
+"GSE39582","Stage",1,0.0552,NA
+"GSE39582","Stage",3,0.1628,NA
+"GSE39582","Stage",5,0.211,NA
+"GSE39582","Stage + 5-gene score",1,0.0554,NA
+"GSE39582","Stage + 5-gene score",3,0.1608,NA
+"GSE39582","Stage + 5-gene score",5,0.2096,NA
